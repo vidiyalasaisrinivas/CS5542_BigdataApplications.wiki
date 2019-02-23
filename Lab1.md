@@ -5,9 +5,11 @@ Code link:[Code](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplicatio
 
 Imported all the required packages related to nltk, matplotlib ,lemmatisation
 
+
 ![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/1.png)
 
 Here we are reading the part of data set and reading them.
+
 
 ![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/2.png)
 
@@ -25,3 +27,18 @@ Below is corresponding output for Tokenisation and lemmatisation
 Below is the statistics of lematised words
 
 ![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/7.png)
+
+**Shift Operation**
+
+Giving the path for images to perform sift operation
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/CODE%20snippets/first.png)
+
+Method to detect key points
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/CODE%20snippets/Second.png)
+
+To Compare two similar images
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/CODE%20snippets/third.png)
+
