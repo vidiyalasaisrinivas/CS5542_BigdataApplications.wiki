@@ -2,6 +2,8 @@ We are performing tokenisation and lemmatisation on our data set , Performing Fe
 
 Code link:[Code](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/tree/master/Lab%201)
 
+vedio link: [vedio for lab1](https://youtu.be/Vjdrv6IfsNo)
+
 
 Imported all the required packages related to nltk, matplotlib ,lemmatisation
 
