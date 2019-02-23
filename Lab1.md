@@ -11,3 +11,17 @@ Here we are reading the part of data set and reading them.
 
 ![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/2.png)
 
+We are reading the captions and performing tokenisation
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/3.png)
+
+Then we are converting tokens into lema
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/4.png)
+
+We are counting the frequency of key words
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/5.png)
+
+Below is corresponding output for Tokenisation and lemmatisation
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/6.png)
+Below is the statistics of lematised words
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/Token/docs/code%20snippets/7.png)
