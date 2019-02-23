@@ -42,3 +42,5 @@ To Compare two similar images
 
 ![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/CODE%20snippets/third.png)
 
+
+
