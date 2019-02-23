@@ -42,5 +42,14 @@ To Compare two similar images
 
 ![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/CODE%20snippets/third.png)
 
+below are outputs generated for shift operation
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/Tree1.PNG)
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/Compare.PNG)
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/tree2.PNG)
+
+![](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab%201/SHIFT/Docs/Shift/tree4.PNG)
+
 
 
