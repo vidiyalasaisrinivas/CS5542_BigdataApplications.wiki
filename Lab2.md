@@ -7,3 +7,9 @@ Generated captions for your own dataset using the Show and Tell
 Given path for images and reading
 
 ![1](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/1.png)
+
+![2](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/2.png)
+
+![3](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/3.png)
+
+![4](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/4.png)
