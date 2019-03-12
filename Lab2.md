@@ -6,3 +6,4 @@ We converted into json format and given input for caption metrics master and got
 Generated captions for your own dataset using the Show and Tell
 Given path for images and reading
 
+![1](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/1.png)
