@@ -1,1 +1,8 @@
-..
+Introduction :
+We are Generating Captions (Show & tell ) for Images on Dataset using various technique and evaluating performance
+Explanation:  Given my images for key words dog ,Tree,Field,grass show and tell given the captions for the given images
+We converted into json format and given input for caption metrics master and got results in  BLEU, CIDER, METEOR and ROGUE measures
+
+Generated captions for your own dataset using the Show and Tell
+Given path for images and reading
+
