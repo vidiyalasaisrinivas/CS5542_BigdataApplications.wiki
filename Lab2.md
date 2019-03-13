@@ -29,21 +29,36 @@ Model and Generated 4 captions for each image. (Beam Search k=4)
 Saved output 
 
 ![8](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/8.png)
+accuracy in BLEU, CIDER, METEOR and ROGUE measures.
 
 ![9](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/9.png)
+Taken the converted input of caption in json format
 
 ![10](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/10.png)
+Output
 
 ![11](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/11.png)
 
+
 ![12](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/12.png)
 
+Run the main method got the results
+
+
 ![13](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/13.png)
+Blue functionality
 
 ![14](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/14.png)
 
 ![15](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/15.png)
 
+Cider Functionality
+
+
 ![16](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/16.png)
 
+Metero  functionality
+
+
 ![17](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/17.png)
+Rouge functionality
