@@ -31,9 +31,9 @@ Saved output
 ![8](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/8.png)
 accuracy in BLEU, CIDER, METEOR and ROGUE measures.
 
-
-![9](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/9.png)
 Taken the converted input of caption in json format
+![9](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/9.png)
+
 
 ![10](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/10.png)
 Output
