@@ -12,16 +12,21 @@ Given path for images and reading
 Generating Captions
 ![2](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/2.png)
 
-
+Got 4 Captions for each image
 ![3](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/3.png)
+Dataset images
 
 ![4](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/4.png)
+one of sample image
 
 ![5](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/5.png)
 
+
 ![6](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/6.png)
+Model and Generated 4 captions for each image. (Beam Search k=4)
 
 ![7](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/7.png)
+Saved output 
 
 ![8](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/8.png)
 
