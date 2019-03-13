@@ -41,7 +41,6 @@ Output
 
 
 ![12](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/12.png)
-
 Run the main method got the results
 
 
@@ -51,12 +50,10 @@ Blue functionality
 ![14](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/14.png)
 
 ![15](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/15.png)
-
 Cider Functionality
 
 
 ![16](https://github.com/vidiyalasaisrinivas/CS5542_BigdataApplications/blob/master/Lab2/docs/16.png)
-
 Metero  functionality
 
 
